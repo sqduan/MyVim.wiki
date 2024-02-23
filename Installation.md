@@ -6,4 +6,3 @@ Then run installation script and enjoy!
 ```
 sh install.sh
 ```
-
