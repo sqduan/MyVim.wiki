@@ -3,3 +3,12 @@ This page lists the necessary shortcuts in MyVim and help you to use it more smo
 |Shortcut|  Function  |
 |----|----|
 |`F6`|Open NerdTree explore|
+
+
+# Inline terminal support
+|Shortcut|  Function  |
+|----|----|
+|`F2`|Toggle floating terminal|
+|`F3`|To previous floaterm window|
+|`F4`|To next floaterm window|
+|`F12`|Open new floating terminal|
