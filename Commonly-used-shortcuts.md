@@ -4,6 +4,10 @@ This page lists the necessary shortcuts in MyVim and help you to use it more smo
 |----|----|
 |`F6`|Open NerdTree explore|
 
+# Text
+|Shortcut|  Function  |
+|----|----|
+|`Z + l`|Toggle text correction|
 
 # Inline terminal support
 |Shortcut|  Function  |
