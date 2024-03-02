@@ -16,8 +16,8 @@ MyVim use floaterm to support inline terminal, use the following shortcuts to to
 |----|----|
 |`F2`|Toggle floating terminal|
 |`F3`|To previous floaterm window|
+|`F4`|To next floaterm window|
+|`F12`|Open new floating terminal|
 
 # EZ Coding!
 MyVim introduce the copilot plugin to support auto code generation, please visit its main interface for help.
-|`F4`|To next floaterm window|
-|`F12`|Open new floating terminal|
