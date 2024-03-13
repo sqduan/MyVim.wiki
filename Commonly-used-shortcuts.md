@@ -9,8 +9,8 @@ This page lists the necessary shortcuts in MyVim and help you to use it more smo
 |----|----|
 |`<Leader> + c`|Create new tab|
 |`<Leader> + q`|Close current tab|
-|`<Leader> + n`|Move to next tab|
-|`<Leader> + n`|Move to prev tab|
+|`<Leader> + n` or <-|Move to next tab|
+|`<Leader> + p` or ->|Move to prev tab|
 
 # Text
 |Shortcut|  Function  |
