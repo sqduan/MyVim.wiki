@@ -4,6 +4,13 @@ This page lists the necessary shortcuts in MyVim and help you to use it more smo
 |----|----|
 |`F6`|Open NerdTree explore|
 |`<Leader> + w`|Quick save file without close|
+# Tab support
+|Shortcut|  Function  |
+|----|----|
+|`<Leader> + c`|Create new tab|
+|`<Leader> + q`|Close current tab|
+|`<Leader> + n`|Move to next tab|
+|`<Leader> + n`|Move to prev tab|
 
 # Text
 |Shortcut|  Function  |
